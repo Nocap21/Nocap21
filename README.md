@@ -22,11 +22,11 @@ Here are some of the projects I've been working on:
 
   A full-stack AI tool discovery platform where users can discover, search, compare, and bookmark AI tools. Built to make exploring the AI ecosystem a little easier!
 
-- **CAP Finance – Lending Manager** 💰
+- **[CAP Finance – Lending Manager](https://github.com/Nocap21/cap-finance)** 💰
 
   A financial management application for handling investors, borrowers, loans, interest calculations, payments, and wallet operations, with a strong focus on security and financial consistency.
 
-- **Digital Library Management System** 📚
+- **[Digital Library Management System](https://github.com/Nocap21/Digital-Library)** 📚
 
   A library management application that simplifies book management, student records, issuing, returns, and reporting.
 
@@ -34,8 +34,7 @@ Here are some of the projects I've been working on:
 
   My first AI tool discovery platform, featuring search, filters, sorting, bookmarks, comparisons, and recommendations. Built using plain HTML, CSS, and JavaScript.
 
----
-
+  
 ## 🛠️ Technologies I Play With
 
 Here are some of the technologies I've worked with:
