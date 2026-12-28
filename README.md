@@ -14,6 +14,8 @@ Anyway, enough about me. Let's talk about some things I've built! 🚀
 
 ---
 
+
+
 ## 🚀 Projects
 
 Here are some of the projects I've been working on:
@@ -30,9 +32,19 @@ Here are some of the projects I've been working on:
 
   A library management application that simplifies book management, student records, issuing, returns, and reporting.
 
+- **[CAP Co-operative Bank – Banking Management System](https://github.com/Nocap21/CAP-Co-operative-Bank---Banking-Management-System)** 🏦
+
+  A banking application for managing customer accounts and everyday banking operations.
+
+- **[Harbour View Hotel – Hotel Management System](https://github.com/Nocap21/harbour-view-hotel)** 🏨
+
+  A hotel management application for handling room bookings, guests, and hotel operations.
+
 - **[AI Compass V1](https://github.com/Nocap21/AI-Compass)** 🧭
 
   My first AI tool discovery platform, featuring search, filters, sorting, bookmarks, comparisons, and recommendations. Built using plain HTML, CSS, and JavaScript.
+
+
 
   
 ## 🛠️ Technologies I Play With
