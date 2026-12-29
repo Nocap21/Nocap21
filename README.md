@@ -18,32 +18,35 @@ Anyway, enough about me. Let's talk about some things I've built! 🚀
 
 ## 🚀 Projects
 
-Here are some of the projects I've been working on:
+Here are some of the projects I've worked on:
 
-- **[AI Compass V2](https://github.com/Nocap21/AI-Compass-V2)** 🤖
+- [**Age Wallet – Digital Wallet System**](https://github.com/Nocap21/AgeWallet-Digital-Wallet-System) 💳
 
-  A full-stack AI tool discovery platform where users can discover, search, compare, and bookmark AI tools. Built to make exploring the AI ecosystem a little easier!
+  A full-stack digital wallet application for managing balances, deposits, withdrawals, and money transfers, with secure authentication and reliable transaction processing.
 
-- **[CAP Finance – Lending Manager](https://github.com/Nocap21/cap-finance)** 💰
+- [**AI Compass V2**](https://github.com/Nocap21/AI-Compass-V2) 🤖
 
-  A financial management application for handling investors, borrowers, loans, interest calculations, payments, and wallet operations, with a strong focus on security and financial consistency.
+  A full-stack AI tool discovery platform where users can discover, search, compare, and bookmark AI tools.
 
-- **[Digital Library Management System](https://github.com/Nocap21/Digital-Library)** 📚
+- [**CAP Finance – Lending Manager**](https://github.com/Nocap21/cap-finance) 💰
+
+  A financial management application for handling investors, borrowers, loans, interest calculations, payments, and wallet operations.
+
+- [**Digital Library Management System**](https://github.com/Nocap21/Digital-Library) 📚
 
   A library management application that simplifies book management, student records, issuing, returns, and reporting.
 
-- **[CAP Co-operative Bank – Banking Management System](https://github.com/Nocap21/CAP-Co-operative-Bank---Banking-Management-System)** 🏦
+- [**CAP Co-operative Bank – Banking Management System**](https://github.com/Nocap21/CAP-Co-operative-Bank---Banking-Management-System) 🏦
 
   A banking application for managing customer accounts and everyday banking operations.
 
-- **[Harbour View Hotel – Hotel Management System](https://github.com/Nocap21/harbour-view-hotel)** 🏨
+- [**Harbour View Hotel – Hotel Management System**](https://github.com/Nocap21/harbour-view-hotel) 🏨
 
   A hotel management application for handling room bookings, guests, and hotel operations.
 
-- **[AI Compass V1](https://github.com/Nocap21/AI-Compass)** 🧭
+- [**AI Compass V1**](https://github.com/Nocap21/AI-Compass) 🧭
 
   My first AI tool discovery platform, featuring search, filters, sorting, bookmarks, comparisons, and recommendations. Built using plain HTML, CSS, and JavaScript.
-
 
 
   
